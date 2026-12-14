@@ -1,12 +1,12 @@
 module github.com/ConnectEverything/nats-by-example/go
 
-go 1.26.0
+go 1.27.0
 
 require (
-	github.com/nats-io/jwt/v2 v2.8.3
+	github.com/nats-io/jwt/v2 v2.9.1
 	github.com/nats-io/nats-server/v2 v2.15.3
 	github.com/nats-io/nats.go v1.56.0
-	github.com/nats-io/nkeys v0.4.17
+	github.com/nats-io/nkeys v0.5.1
 )
 
 require (
