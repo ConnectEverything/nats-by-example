@@ -13,7 +13,7 @@ dependencies {
     implementation 'io.nats:jnats:2.27.0'
 
     // JSON serialization/deserialization
-    implementation 'tools.jackson.core:jackson-databind:3.3.0'
+    implementation 'tools.jackson.core:jackson-databind:3.3.1'
 }
 
 apply plugin: 'java'
