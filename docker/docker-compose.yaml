@@ -1,6 +1,6 @@
 services:
   nats:
-    image: docker.io/nats:2.15.3
+    image: docker.io/nats:2.15.4
     command:
       - "--debug"
       - "--http_port=8222"
